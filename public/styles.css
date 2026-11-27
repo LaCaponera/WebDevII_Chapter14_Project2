@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f8f6ef; color: #202f2c; font: 1rem/1.55 system-ui, sans-serif; }
+.wrap { max-width: 64rem; margin: auto; padding: 0 5%; }
+header { background: #16473c; color: white; padding: 1rem 0; font-weight: 700; }
+h1, h2, h3 { font-family: Georgia, serif; line-height: 1.2; }
+h1 { margin: 2.5rem 0 1.5rem; font-size: 2.8rem; }
+h2 { margin: 2rem 0 0; }
+h3 { margin: 0; font-size: 1.25rem; }
+form, nav { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-end; }
+form { background: white; padding: 1.25rem; border: 1px solid #bbc9c0; }
+form div { flex: 1 1 12rem; min-width: 0; }
+label { display: block; font-weight: 600; margin-bottom: .35rem; }
+input, select, button { padding: .6rem .8rem; min-height: 2.8rem; border-radius: .25rem; font: inherit; }
+input, select { width: 100%; background: white; color: #202f2c; border: 1px solid #63756c; }
+button { border: 1px solid #16473c; background: #16473c; color: white; cursor: pointer; }
+button:hover { background: #102f28; }
+button:disabled { background: #e0e4df; color: #435349; cursor: default; }
+:focus-visible { outline: 3px solid #a44408; outline-offset: 3px; }
+.records { padding: 0; list-style: none; }
+.records li { padding: 1rem 0; border-top: 1px solid #bbc9c0; }
+.records p { margin: .3rem 0 0; }
+.detail { color: #41574c; font-size: .95rem; }
+nav { margin: 1rem 0 2rem; }
+@media (max-width: 32rem) {
+  h1 { font-size: 2.1rem; }
+  form { display: block; }
+  form div { margin-bottom: .8rem; }
+}
